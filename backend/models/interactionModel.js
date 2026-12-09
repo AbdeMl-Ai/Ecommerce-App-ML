@@ -15,7 +15,7 @@ const interactionSchema = mongoose.Schema(
     eventType: {
         type: String,
         required: true,
-        enum: ["view", "add_to_card", "purchase"]
+        enum: ["view", "add_to_cart", "purchase"]
     },
     sessionId: {
         type: String,

@@ -3,6 +3,8 @@ import mongoose from 'mongoose';
 import asyncHandler from '../middleware/asyncHandler.js';
 import Order from '../models/orderModel.js';
 import getRazorpay from '../config/razorpay.js';
+import Interaction from '../models/interactionModel.js';
+import { logger } from '../observability/logger.js';
 
 const assertRazorpayConfig = () => {
   if (!process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET) {
@@ -144,14 +146,30 @@ const verifyRazorpayPayment = asyncHandler(async (req, res) => {
   }
 
   order.isPaid = true;
-  order.paidAt = new Date();
-  order.paymentResult = {
-    provider: 'razorpay',
-    razorpayOrderId,
-    razorpayPaymentId,
-    status: 'verified',
-    verifiedAt: new Date(),
-  };
+order.paidAt = new Date();
+order.paymentResult = {
+  provider: 'razorpay',
+  razorpayOrderId,
+  razorpayPaymentId,
+  status: 'verified',
+  verifiedAt: new Date(),
+};
+
+const savedOrder = await order.save();
+
+try {
+  await Interaction.insertMany(
+    savedOrder.orderItems.map((item) => ({
+      user: savedOrder.user,
+      product: item.product,
+      eventType: 'purchase',
+    }))
+  );
+} catch (error) {
+  logger.warn({ err: error }, 'Failed to record purchase interactions');
+}
+
+res.json(savedOrder);
 
   res.json(await order.save());
 });

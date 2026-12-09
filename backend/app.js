@@ -11,6 +11,8 @@ import { isMongoReady } from './config/db.js';
 import { notFound, errorHandler } from './middleware/errorMiddleware.js';
 import { httpLogger } from './observability/logger.js';
 import { recordHttpMetrics, register } from './observability/metrics.js';
+import interactionRoutes from './routes/interactionRoutes.js';
+
 
 const app = express();
 
@@ -49,6 +51,7 @@ app.get('/metrics', async (req, res, next) => {
 app.use('/api/products', productRoutes);
 app.use('/api/users', userRoutes);
 app.use('/api/orders', orderRoutes);
+app.use('/api/interactions', interactionRoutes);
 app.use('/api/payments', paymentRoutes);
 app.use('/api/admin/observability', adminObservabilityRoutes);
 app.use(notFound);

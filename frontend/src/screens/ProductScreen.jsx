@@ -10,14 +10,28 @@ import StatusBadge from '../components/StatusBadge';
 import formatCurrency from '../utils/formatCurrency';
 import { addToCart } from '../slices/cartSlice';
 import ProductReviews from '../components/ProductReviews';
+import { useEffect } from 'react';
+import { useLogInteractionMutation } from '../slices/interactionsApiSlice';
 
 const ProductScreen = () => {
   const { id: productId } = useParams();
   const dispatch = useDispatch();
   const navigate = useNavigate();
+  const [logInteraction] = useLogInteractionMutation();
   const [qty, setQty] = useState(1);
   const { data: product, isLoading, error, refetch } = useGetProductDetailQuery(productId);
-  const addToCartHandler = () => { dispatch(addToCart({ ...product, qty })); navigate('/cart'); };
+  useEffect(() => {
+  if (product?._id) {
+    logInteraction({ productId: product._id, eventType: 'view' }).catch(() => {});
+  }
+}, [product?._id, logInteraction]);
+
+  const addToCartHandler = () => {
+  logInteraction({ productId: product._id, eventType: 'add_to_cart' }).catch(() => {});
+  dispatch(addToCart({ ...product, qty }));
+  navigate('/cart');
+};
+
   return (
     <>
       <Link className="back-link" to="/products">← Back to collection</Link>
