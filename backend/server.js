@@ -5,6 +5,11 @@ import app from './app.js';
 import connectDB, { disconnectDB } from './config/db.js';
 import { connectRedis, disconnectRedis } from './config/redis.js';
 import { logger } from './observability/logger.js';
+import cors from 'cors';
+
+
+app.use(cors({ origin: 'http://localhost:3000', credentials: true }));
+
 
 const currentDirectory = path.dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: path.resolve(currentDirectory, '../.env') });

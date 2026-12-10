@@ -108,6 +108,36 @@ const invalidateProductCache = async (productId, { requestId } = {}) => {
   }
 };
 
+
+const invalidateCacheByPattern = async (pattern, { requestId } = {}) => {
+  if (!isRedisReady()) return 0;
+
+  try {
+    const client = getRedisClient();
+    let cursor = '0';
+    let deletedCount = 0;
+
+    do {
+      const reply = await client.scan(cursor, {
+        MATCH: pattern,
+        COUNT: 100,
+      });
+      cursor = String(reply.cursor);
+      const keys = reply.keys || [];
+
+      if (keys.length > 0) {
+        deletedCount += await client.del(keys);
+      }
+    } while (cursor !== '0');
+
+    logger.info({ requestId, pattern, deletedCount }, 'Invalidated Redis cache pattern');
+    return deletedCount;
+  } catch (error) {
+    logCacheFailure({ cache: 'recommendation', operation: 'invalidate', requestId, error });
+    return 0;
+  }
+};
+
 export {
   createProductCacheKey,
   createProductListCacheKey,
@@ -115,4 +145,5 @@ export {
   writeCache,
   invalidateProductCache,
   invalidateProductListCaches,
+  invalidateCacheByPattern,
 };

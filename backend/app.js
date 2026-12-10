@@ -12,9 +12,30 @@ import { notFound, errorHandler } from './middleware/errorMiddleware.js';
 import { httpLogger } from './observability/logger.js';
 import { recordHttpMetrics, register } from './observability/metrics.js';
 import interactionRoutes from './routes/interactionRoutes.js';
-
+import recommendationRoutes from './routes/recommendationRoutes.js';
 
 const app = express();
+
+const allowedOrigins = [
+  process.env.CLIENT_URL,
+  'http://localhost:3000',
+  'http://127.0.0.1:3000',
+].filter(Boolean);
+
+const corsOptions = {
+  origin(origin, callback) {
+    if (!origin || allowedOrigins.includes(origin)) {
+      return callback(null, true);
+    }
+    return callback(new Error(`Not allowed by CORS: ${origin}`));
+  },
+  credentials: true,
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization'],
+};
+
+app.use(cors(corsOptions));
+app.options(/.*/, cors(corsOptions));
 
 app.use(httpLogger);
 app.use((req, res, next) => {
@@ -24,20 +45,29 @@ app.use((req, res, next) => {
   });
   next();
 });
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
-app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:3000', credentials: true }));
 
 app.get('/', (req, res) => res.send('Api is running'));
-app.get('/health', (req, res) => res.status(200).json({
-  status: 'ok', uptime: process.uptime(), timestamp: new Date().toISOString(),
-}));
+app.get('/health', (req, res) =>
+  res.status(200).json({
+    status: 'ok',
+    uptime: process.uptime(),
+    timestamp: new Date().toISOString(),
+  })
+);
 app.get('/ready', (req, res) => {
   const mongodb = isMongoReady() ? 'up' : 'down';
   const redis = isRedisReady() ? 'up' : 'down';
-  if (mongodb === 'down') return res.status(503).json({ status: 'not_ready', services: { mongodb, redis } });
-  return res.status(200).json({ status: redis === 'up' ? 'ready' : 'degraded', services: { mongodb, redis } });
+  if (mongodb === 'down') {
+    return res.status(503).json({ status: 'not_ready', services: { mongodb, redis } });
+  }
+  return res.status(200).json({
+    status: redis === 'up' ? 'ready' : 'degraded',
+    services: { mongodb, redis },
+  });
 });
 app.get('/metrics', async (req, res, next) => {
   try {
@@ -48,12 +78,14 @@ app.get('/metrics', async (req, res, next) => {
   }
 });
 
+app.use('/api/recommendations', recommendationRoutes);
 app.use('/api/products', productRoutes);
 app.use('/api/users', userRoutes);
 app.use('/api/orders', orderRoutes);
 app.use('/api/interactions', interactionRoutes);
 app.use('/api/payments', paymentRoutes);
 app.use('/api/admin/observability', adminObservabilityRoutes);
+
 app.use(notFound);
 app.use(errorHandler);
 
