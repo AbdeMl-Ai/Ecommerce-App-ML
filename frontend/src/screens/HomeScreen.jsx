@@ -7,6 +7,8 @@ import Loader from '../components/Loader';
 import ApiError from '../components/ApiError';
 import { useState } from 'react';
 import useReducedMotion from '../hooks/useReducedMotion';
+import HomeRecommendations from '../components/HomeRecommendations';
+import { handleProductImageError, normalizeProductImage } from '../utils/productImage';
 
 const HomeScreen = () => {
   const reducedMotion = useReducedMotion();
@@ -28,7 +30,7 @@ const HomeScreen = () => {
           <Link to="/products" className="btn btn-primary">Explore the collection <span aria-hidden="true">→</span></Link>
         </div>
         <div className="hero-feature">
-          {featured ? <Link to={`/product/${featured._id}`} className="hero-product"><img src={featured.image} alt={featured.name} /><span><small>IN THE COLLECTION</small><strong>{featured.name}</strong><span aria-hidden="true">Explore ↗</span></span></Link>
+          {featured ? <Link to={`/product/${featured._id}`} className="hero-product"><img src={normalizeProductImage(featured.image)} alt={featured.name} onError={handleProductImageError} /><span><small>IN THE COLLECTION</small><strong>{featured.name}</strong><span aria-hidden="true">Explore ↗</span></span></Link>
             : <div className="hero-placeholder"><FaShoppingBag aria-hidden="true" /><span>Your everyday, upgraded.</span></div>}
         </div>
       </section></Carousel.Item>
@@ -41,6 +43,7 @@ const HomeScreen = () => {
         <div><FaBoxOpen aria-hidden="true" /><span><strong>Stay in the loop</strong><small>View order status in your account</small></span></div>
       </div>
       <section className="category-section" aria-labelledby="categories-title"><div className="page-heading"><h2 id="categories-title">Shop by Category</h2><Link to="/products">All Categories →</Link></div><div className="category-tiles">{categoryData?.categories.map((category) => <Link key={category} to={`/products?${new URLSearchParams({ category })}`}><FaBoxOpen aria-hidden="true" />{category}<span aria-hidden="true">↗</span></Link>)}</div>{categoryError && <p className="text-muted">Categories are temporarily unavailable.</p>}</section>
+      <HomeRecommendations />
       <section id="collection" className="collection">
         <div className="page-heading"><div><p className="eyebrow">Find your next favourite</p><h2>Latest products</h2></div><Link to="/products">View All Products →</Link></div>
         {isLoading ? <Loader /> : error ? <ApiError error={error} onRetry={refetch} /> : products.length === 0 ? <div className="empty-state"><h3>The collection is on its way</h3><p>Check back soon for available products.</p></div> : (

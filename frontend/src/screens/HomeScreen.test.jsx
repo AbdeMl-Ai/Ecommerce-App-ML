@@ -13,6 +13,7 @@ jest.mock('../slices/productsApiSlice', () => ({
   useGetProductsQuery: () => ({ data: { products: [] }, refetch: jest.fn() }),
   useGetProductCategoriesQuery: () => ({ data: { categories: [] } }),
 }));
+jest.mock('../components/HomeRecommendations', () => () => null);
 
 test('carousel interval pauses on hover and resumes without duplicate state', () => {
   render(<MemoryRouter><HomeScreen /></MemoryRouter>);

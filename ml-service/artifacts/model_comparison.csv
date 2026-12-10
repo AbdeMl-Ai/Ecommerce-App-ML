@@ -1,0 +1,5 @@
+model,precision@5,recall@5,coverage@5
+Popularity-Based,0.0395,0.0132,0.119
+Content-Based,0.2519,0.0935,0.9524
+Collaborative Filtering,0.2494,0.0919,0.9365
+Hybrid,0.2691,0.0989,0.9683

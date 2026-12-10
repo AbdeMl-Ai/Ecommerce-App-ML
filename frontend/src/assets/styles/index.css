@@ -80,6 +80,7 @@ a { color: var(--primary); text-decoration: none; } a:hover { color: #0b3d32; te
 .trust-strip > div { display: flex; align-items: center; gap: .85rem; justify-content: center; } .trust-strip svg { color: var(--primary); font-size: 1.2rem; flex-shrink: 0; }
 .trust-strip strong,.trust-strip small { display: block; } .trust-strip strong { font-size: .85rem; } .trust-strip small { font-size: .75rem; color: var(--muted); }
 .collection { scroll-margin-top: 140px; }
+.recommendation-section { margin: 0 0 3rem; scroll-margin-top: 140px; }
 .card { border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
 .card-body { padding: 1.4rem; }
 .product-card { box-shadow: none; transition: transform .15s ease, box-shadow .15s ease; } .product-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }

@@ -10,6 +10,7 @@ import { useCreateOrderMutation } from "../slices/ordersApiSlice";
 import { clearCartItems } from "../slices/cartSlice";
 
 import CheckoutSteps from "../components/CheckoutSteps";
+import { handleProductImageError, normalizeProductImage } from "../utils/productImage";
 
 const PlaceOrderScreen = () => {
   const navigate = useNavigate();
@@ -76,10 +77,11 @@ const PlaceOrderScreen = () => {
                       <Row>
                         <Col md={1}>
                           <Image
-                            src={item.image}
+                            src={normalizeProductImage(item.image)}
                             alt={item.name}
                             fluid
                             rounded
+                            onError={handleProductImageError}
                           />
                         </Col>
                         <Col>

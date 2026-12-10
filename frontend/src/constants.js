@@ -9,3 +9,4 @@ export const USERS_URL = 'api/users';
 export const ORDERS_URL = 'api/orders';
 export const PAYMENTS_URL = 'api/payments';
 export const INTERACTIONS_URL = 'api/interactions';
+export const RECOMMENDATIONS_URL = 'api/recommendations';

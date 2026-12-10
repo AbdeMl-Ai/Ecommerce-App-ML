@@ -1,0 +1,127 @@
+product_id,name,category,brand,price,price_norm,rating,numReviews,countInStock,is_synthetic,cat_Accessories,cat_Audio,cat_Cameras,cat_Electronics,cat_Fashion & Accessories,cat_Fitness & Outdoors,cat_Gaming,cat_Home & Kitchen,cat_Phones,brand_Amazon,brand_Apple,brand_Cannon,brand_CoreFlex,brand_Logitech,brand_SonicWave,brand_Sony,brand_ThreadLine,brand_UrbanBrew
+6b18a32214dc4abc8fba3d90,Airpods Wireless Bluetooth Headphones,Audio,Apple,89.99,4.5107496103686,4.5,12,10,False,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+6b18a32214dc4abc8fba3d91,iPhone 11 Pro 256GB Memory,Phones,Apple,599.99,6.398578295461671,4.0,8,7,False,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+6b18a32214dc4abc8fba3d92,Cannon EOS 80D DSLR Camera,Cameras,Cannon,929.99,6.83624853608082,3.0,12,5,False,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+6b18a32214dc4abc8fba3d93,Sony Playstation 4 Pro White Version,Gaming,Sony,399.99,5.99393648933976,5.0,12,11,False,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0
+6b18a32214dc4abc8fba3d94,Logitech G-Series Gaming Mouse,Accessories,Logitech,49.99,3.9316295350670645,3.5,10,7,False,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+6b18a32214dc4abc8fba3d95,Amazon Echo Dot 3rd Generation,Audio,Amazon,29.99,3.433664571799657,4.0,12,0,False,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c3188,[SYNTH] SonicWave Wireless Headphones #1,Electronics,SonicWave,40.05,3.714790835898437,0.0,0,50,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c3189,[SYNTH] UrbanBrew Air Fryer Compact #2,Home & Kitchen,UrbanBrew,62.62,4.152927886320998,0.0,0,21,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c318a,[SYNTH] CoreFlex Insulated Bottle #3,Fitness & Outdoors,CoreFlex,46.41,3.8588331769140267,0.0,0,31,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c318b,[SYNTH] ThreadLine Running Cap #4,Fashion & Accessories,ThreadLine,109.98,4.709350004897755,0.0,0,23,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c318c,[SYNTH] SonicWave Webcam Pro #5,Electronics,SonicWave,194.25,5.274280788719795,0.0,0,42,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c318d,[SYNTH] UrbanBrew Ceramic Kettle #6,Home & Kitchen,UrbanBrew,45.91,3.8482308723403666,0.0,0,39,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c318e,[SYNTH] CoreFlex Resistance Bands #7,Fitness & Outdoors,CoreFlex,77.43,4.362206507224575,0.0,0,56,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c318f,[SYNTH] ThreadLine Minimalist Watch #8,Fashion & Accessories,ThreadLine,125.99,4.844108343200942,0.0,0,59,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c3190,[SYNTH] SonicWave Smart Lamp #9,Electronics,SonicWave,183.49,5.217595261469674,0.0,0,94,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c3191,[SYNTH] UrbanBrew Table Mixer #10,Home & Kitchen,UrbanBrew,64.3,4.178992036282385,0.0,0,77,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c3192,[SYNTH] CoreFlex Yoga Mat Pro #11,Fitness & Outdoors,CoreFlex,98.85,4.603669059861824,0.0,0,68,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c3193,[SYNTH] ThreadLine Canvas Tote #12,Fashion & Accessories,ThreadLine,27.43,3.3474449256629084,0.0,0,90,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c3194,[SYNTH] SonicWave USB-C Hub #13,Electronics,SonicWave,124.57,4.8328633720008725,0.0,0,36,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c3195,[SYNTH] UrbanBrew Storage Set #14,Home & Kitchen,UrbanBrew,60.75,4.123093975508087,0.0,0,21,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c3196,[SYNTH] CoreFlex Jump Rope #15,Fitness & Outdoors,CoreFlex,117.35,4.7736463359599925,0.0,0,40,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c3197,[SYNTH] ThreadLine Cotton Hoodie #16,Fashion & Accessories,ThreadLine,120.27,4.7980194646687,0.0,0,21,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c3198,[SYNTH] SonicWave Mechanical Keyboard #17,Electronics,SonicWave,47.35,3.8784662218993033,0.0,0,78,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c3199,[SYNTH] UrbanBrew Espresso Grinder #18,Home & Kitchen,UrbanBrew,118.94,4.786991617740363,0.0,0,50,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c319a,[SYNTH] CoreFlex Trail Backpack #19,Fitness & Outdoors,CoreFlex,61.92,4.1418640781900775,0.0,0,96,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c319b,[SYNTH] ThreadLine Leather Belt #20,Fashion & Accessories,ThreadLine,106.79,4.680184889793537,0.0,0,23,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c319c,[SYNTH] SonicWave Wireless Headphones #21,Electronics,SonicWave,127.87,4.8588041443003,0.0,0,82,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c319d,[SYNTH] UrbanBrew Air Fryer Compact #22,Home & Kitchen,UrbanBrew,164.5,5.1089711948171175,0.0,0,56,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c319e,[SYNTH] CoreFlex Insulated Bottle #23,Fitness & Outdoors,CoreFlex,51.51,3.961003627649768,0.0,0,47,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c319f,[SYNTH] ThreadLine Running Cap #24,Fashion & Accessories,ThreadLine,19.4,3.0155349008501706,0.0,0,34,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31a0,[SYNTH] SonicWave Webcam Pro #25,Electronics,SonicWave,178.18,5.188390887169432,0.0,0,8,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31a1,[SYNTH] UrbanBrew Ceramic Kettle #26,Home & Kitchen,UrbanBrew,159.5,5.07829394257007,0.0,0,8,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31a2,[SYNTH] CoreFlex Resistance Bands #27,Fitness & Outdoors,CoreFlex,85.43,4.459334837764547,0.0,0,39,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31a3,[SYNTH] ThreadLine Minimalist Watch #28,Fashion & Accessories,ThreadLine,35.7,3.6027767550605247,0.0,0,78,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31a4,[SYNTH] SonicWave Smart Lamp #29,Electronics,SonicWave,117.49,4.7748285688286485,0.0,0,17,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31a5,[SYNTH] UrbanBrew Table Mixer #30,Home & Kitchen,UrbanBrew,105.17,4.665041583025482,0.0,0,23,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31a6,[SYNTH] CoreFlex Yoga Mat Pro #31,Fitness & Outdoors,CoreFlex,34.64,3.573468602602609,0.0,0,11,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31a7,[SYNTH] ThreadLine Canvas Tote #32,Fashion & Accessories,ThreadLine,84.4,4.447346100794524,0.0,0,44,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31a8,[SYNTH] SonicWave USB-C Hub #33,Electronics,SonicWave,141.16,4.956953183846396,0.0,0,90,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31a9,[SYNTH] UrbanBrew Storage Set #34,Home & Kitchen,UrbanBrew,147.8,5.002603122398992,0.0,0,14,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31aa,[SYNTH] CoreFlex Jump Rope #35,Fitness & Outdoors,CoreFlex,96.43,4.57913417143725,0.0,0,62,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31ab,[SYNTH] ThreadLine Cotton Hoodie #36,Fashion & Accessories,ThreadLine,96.62,4.5810823904590015,0.0,0,61,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31ac,[SYNTH] SonicWave Mechanical Keyboard #37,Electronics,SonicWave,96.25,4.577284982498556,0.0,0,100,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31ad,[SYNTH] UrbanBrew Espresso Grinder #38,Home & Kitchen,UrbanBrew,39.08,3.6908774567766094,0.0,0,86,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31ae,[SYNTH] CoreFlex Trail Backpack #39,Fitness & Outdoors,CoreFlex,34.97,3.5826852577075323,0.0,0,17,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31af,[SYNTH] ThreadLine Leather Belt #40,Fashion & Accessories,ThreadLine,136.85,4.926166137469806,0.0,0,52,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31b0,[SYNTH] SonicWave Wireless Headphones #41,Electronics,SonicWave,165.23,5.113372371547368,0.0,0,67,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31b1,[SYNTH] UrbanBrew Air Fryer Compact #42,Home & Kitchen,UrbanBrew,29.04,3.402529826895934,0.0,0,82,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31b2,[SYNTH] CoreFlex Insulated Bottle #43,Fitness & Outdoors,CoreFlex,48.7,3.906004933102583,0.0,0,64,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31b3,[SYNTH] ThreadLine Running Cap #44,Fashion & Accessories,ThreadLine,53.38,3.995996439204325,0.0,0,85,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31b4,[SYNTH] SonicWave Webcam Pro #45,Electronics,SonicWave,172.45,5.155889373415759,0.0,0,31,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31b5,[SYNTH] UrbanBrew Ceramic Kettle #46,Home & Kitchen,UrbanBrew,36.51,3.624607564093796,0.0,0,97,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31b6,[SYNTH] CoreFlex Resistance Bands #47,Fitness & Outdoors,CoreFlex,29.61,3.421326752957321,0.0,0,96,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31b7,[SYNTH] ThreadLine Minimalist Watch #48,Fashion & Accessories,ThreadLine,86.49,4.471524501118173,0.0,0,71,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31b8,[SYNTH] SonicWave Smart Lamp #49,Electronics,SonicWave,212.62,5.3641987356615495,0.0,0,17,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31b9,[SYNTH] UrbanBrew Table Mixer #50,Home & Kitchen,UrbanBrew,80.35,4.3987608336650466,0.0,0,43,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31ba,[SYNTH] CoreFlex Yoga Mat Pro #51,Fitness & Outdoors,CoreFlex,57.55,4.069881090043726,0.0,0,98,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31bb,[SYNTH] ThreadLine Canvas Tote #52,Fashion & Accessories,ThreadLine,67.98,4.233816607508695,0.0,0,77,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31bc,[SYNTH] SonicWave USB-C Hub #53,Electronics,SonicWave,185.47,5.228270368236002,0.0,0,55,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31bd,[SYNTH] UrbanBrew Storage Set #54,Home & Kitchen,UrbanBrew,96.66,4.581492058633514,0.0,0,74,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31be,[SYNTH] CoreFlex Jump Rope #55,Fitness & Outdoors,CoreFlex,61.75,4.139158578011894,0.0,0,51,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31bf,[SYNTH] ThreadLine Cotton Hoodie #56,Fashion & Accessories,ThreadLine,109.96,4.7091697760065765,0.0,0,39,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31c0,[SYNTH] SonicWave Mechanical Keyboard #57,Electronics,SonicWave,26.33,3.3079849999399764,0.0,0,64,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31c1,[SYNTH] UrbanBrew Espresso Grinder #58,Home & Kitchen,UrbanBrew,136.0,4.919980925828125,0.0,0,18,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31c2,[SYNTH] CoreFlex Trail Backpack #59,Fitness & Outdoors,CoreFlex,36.6,3.6270040503958487,0.0,0,79,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31c3,[SYNTH] ThreadLine Leather Belt #60,Fashion & Accessories,ThreadLine,84.36,4.446877606993498,0.0,0,49,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31c4,[SYNTH] SonicWave Wireless Headphones #61,Electronics,SonicWave,157.59,5.066322255510509,0.0,0,74,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31c5,[SYNTH] UrbanBrew Air Fryer Compact #62,Home & Kitchen,UrbanBrew,52.19,3.9738704087542263,0.0,0,42,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31c6,[SYNTH] CoreFlex Insulated Bottle #63,Fitness & Outdoors,CoreFlex,62.73,4.154655409326203,0.0,0,14,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31c7,[SYNTH] ThreadLine Running Cap #64,Fashion & Accessories,ThreadLine,69.28,4.252487263318897,0.0,0,57,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31c8,[SYNTH] SonicWave Webcam Pro #65,Electronics,SonicWave,73.29,4.307976353163715,0.0,0,61,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31c9,[SYNTH] UrbanBrew Ceramic Kettle #66,Home & Kitchen,UrbanBrew,54.53,4.016923415253516,0.0,0,5,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31ca,[SYNTH] CoreFlex Resistance Bands #67,Fitness & Outdoors,CoreFlex,46.36,3.8577779905757503,0.0,0,39,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31cb,[SYNTH] ThreadLine Minimalist Watch #68,Fashion & Accessories,ThreadLine,47.93,3.8903907053010323,0.0,0,76,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31cc,[SYNTH] SonicWave Smart Lamp #69,Electronics,SonicWave,116.98,4.770515118574929,0.0,0,68,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31cd,[SYNTH] UrbanBrew Table Mixer #70,Home & Kitchen,UrbanBrew,120.96,4.803693122120054,0.0,0,81,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31ce,[SYNTH] CoreFlex Yoga Mat Pro #71,Fitness & Outdoors,CoreFlex,103.28,4.647079589065301,0.0,0,90,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31cf,[SYNTH] ThreadLine Canvas Tote #72,Fashion & Accessories,ThreadLine,148.79,5.009234313180627,0.0,0,35,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31d0,[SYNTH] SonicWave USB-C Hub #73,Electronics,SonicWave,99.02,4.605370165990758,0.0,0,93,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31d1,[SYNTH] UrbanBrew Storage Set #74,Home & Kitchen,UrbanBrew,76.17,4.346010780469512,0.0,0,26,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31d2,[SYNTH] CoreFlex Jump Rope #75,Fitness & Outdoors,CoreFlex,102.05,4.635214307336468,0.0,0,84,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31d3,[SYNTH] ThreadLine Cotton Hoodie #76,Fashion & Accessories,ThreadLine,130.6,4.879767018891217,0.0,0,36,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31d4,[SYNTH] SonicWave Mechanical Keyboard #77,Electronics,SonicWave,184.5,5.22305488204749,0.0,0,72,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31d5,[SYNTH] UrbanBrew Espresso Grinder #78,Home & Kitchen,UrbanBrew,23.04,3.179719109667007,0.0,0,90,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31d6,[SYNTH] CoreFlex Trail Backpack #79,Fitness & Outdoors,CoreFlex,126.5,4.848116364598481,0.0,0,14,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31d7,[SYNTH] ThreadLine Leather Belt #80,Fashion & Accessories,ThreadLine,19.31,3.011113375592293,0.0,0,58,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31d8,[SYNTH] SonicWave Wireless Headphones #81,Electronics,SonicWave,31.97,3.49559805708364,0.0,0,25,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31d9,[SYNTH] UrbanBrew Air Fryer Compact #82,Home & Kitchen,UrbanBrew,95.91,4.573782712746459,0.0,0,33,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31da,[SYNTH] CoreFlex Insulated Bottle #83,Fitness & Outdoors,CoreFlex,43.3,3.7909846770510898,0.0,0,95,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31db,[SYNTH] ThreadLine Running Cap #84,Fashion & Accessories,ThreadLine,92.03,4.532922021780467,0.0,0,40,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31dc,[SYNTH] SonicWave Webcam Pro #85,Electronics,SonicWave,141.89,4.9620751034808785,0.0,0,84,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31dd,[SYNTH] UrbanBrew Ceramic Kettle #86,Home & Kitchen,UrbanBrew,177.85,5.186547465705027,0.0,0,17,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31de,[SYNTH] CoreFlex Resistance Bands #87,Fitness & Outdoors,CoreFlex,61.91,4.141705133581938,0.0,0,83,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31df,[SYNTH] ThreadLine Minimalist Watch #88,Fashion & Accessories,ThreadLine,28.94,3.3991953789914824,0.0,0,49,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31e0,[SYNTH] SonicWave Smart Lamp #89,Electronics,SonicWave,160.46,5.08425743396687,0.0,0,30,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31e1,[SYNTH] UrbanBrew Table Mixer #90,Home & Kitchen,UrbanBrew,35.25,3.590439381300684,0.0,0,48,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31e2,[SYNTH] CoreFlex Yoga Mat Pro #91,Fitness & Outdoors,CoreFlex,72.82,4.301629697601852,0.0,0,38,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31e3,[SYNTH] ThreadLine Canvas Tote #92,Fashion & Accessories,ThreadLine,50.93,3.9498966578562276,0.0,0,72,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31e4,[SYNTH] SonicWave USB-C Hub #93,Electronics,SonicWave,218.62,5.3918987801695675,0.0,0,73,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31e5,[SYNTH] UrbanBrew Storage Set #94,Home & Kitchen,UrbanBrew,165.29,5.113733252099823,0.0,0,47,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31e6,[SYNTH] CoreFlex Jump Rope #95,Fitness & Outdoors,CoreFlex,90.68,4.51830425296643,0.0,0,25,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31e7,[SYNTH] ThreadLine Cotton Hoodie #96,Fashion & Accessories,ThreadLine,143.51,4.973348709310239,0.0,0,49,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31e8,[SYNTH] SonicWave Mechanical Keyboard #97,Electronics,SonicWave,94.68,4.561009290202322,0.0,0,63,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31e9,[SYNTH] UrbanBrew Espresso Grinder #98,Home & Kitchen,UrbanBrew,92.91,4.542336876816522,0.0,0,18,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31ea,[SYNTH] CoreFlex Trail Backpack #99,Fitness & Outdoors,CoreFlex,34.9,3.580737295494233,0.0,0,44,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31eb,[SYNTH] ThreadLine Leather Belt #100,Fashion & Accessories,ThreadLine,129.91,4.874510064192008,0.0,0,46,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31ec,[SYNTH] SonicWave Wireless Headphones #101,Electronics,SonicWave,198.66,5.296615919908279,0.0,0,30,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31ed,[SYNTH] UrbanBrew Air Fryer Compact #102,Home & Kitchen,UrbanBrew,117.56,4.775419161547776,0.0,0,44,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31ee,[SYNTH] CoreFlex Insulated Bottle #103,Fitness & Outdoors,CoreFlex,114.03,4.745192963907919,0.0,0,25,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31ef,[SYNTH] ThreadLine Running Cap #104,Fashion & Accessories,ThreadLine,88.93,4.499031589926425,0.0,0,46,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31f0,[SYNTH] SonicWave Webcam Pro #105,Electronics,SonicWave,75.16,4.33283639048311,0.0,0,57,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31f1,[SYNTH] UrbanBrew Ceramic Kettle #106,Home & Kitchen,UrbanBrew,44.7,3.822098297900159,0.0,0,76,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31f2,[SYNTH] CoreFlex Resistance Bands #107,Fitness & Outdoors,CoreFlex,21.24,3.1018924693823817,0.0,0,97,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31f3,[SYNTH] ThreadLine Minimalist Watch #108,Fashion & Accessories,ThreadLine,107.01,4.682223815430383,0.0,0,85,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31f4,[SYNTH] SonicWave Smart Lamp #109,Electronics,SonicWave,29.73,3.425239376142393,0.0,0,26,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31f5,[SYNTH] UrbanBrew Table Mixer #110,Home & Kitchen,UrbanBrew,75.66,4.339380059952409,0.0,0,63,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31f6,[SYNTH] CoreFlex Yoga Mat Pro #111,Fitness & Outdoors,CoreFlex,75.46,4.336767728268267,0.0,0,69,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31f7,[SYNTH] ThreadLine Canvas Tote #112,Fashion & Accessories,ThreadLine,65.73,4.200654626915515,0.0,0,49,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31f8,[SYNTH] SonicWave USB-C Hub #113,Electronics,SonicWave,94.28,4.556819925047044,0.0,0,75,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31f9,[SYNTH] UrbanBrew Storage Set #114,Home & Kitchen,UrbanBrew,132.29,4.892527205615926,0.0,0,92,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31fa,[SYNTH] CoreFlex Jump Rope #115,Fitness & Outdoors,CoreFlex,105.66,4.669646205172456,0.0,0,5,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31fb,[SYNTH] ThreadLine Cotton Hoodie #116,Fashion & Accessories,ThreadLine,100.41,4.619171705623905,0.0,0,99,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+6b19bd0d91c6d3c4cf4c31fc,[SYNTH] SonicWave Mechanical Keyboard #117,Electronics,SonicWave,196.22,5.284319856904183,0.0,0,59,True,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+6b19bd0d91c6d3c4cf4c31fd,[SYNTH] UrbanBrew Espresso Grinder #118,Home & Kitchen,UrbanBrew,106.07,4.673482826170178,0.0,0,59,True,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+6b19bd0d91c6d3c4cf4c31fe,[SYNTH] CoreFlex Trail Backpack #119,Fitness & Outdoors,CoreFlex,15.9,2.8273136219290276,0.0,0,23,True,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+6b19bd0d91c6d3c4cf4c31ff,[SYNTH] ThreadLine Leather Belt #120,Fashion & Accessories,ThreadLine,44.9,3.8264651170664994,0.0,0,28,True,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0

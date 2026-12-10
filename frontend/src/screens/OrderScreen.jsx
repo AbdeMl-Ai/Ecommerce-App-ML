@@ -14,6 +14,7 @@ import {
   useVerifyRazorpayPaymentMutation,
   useUpdateFulfillmentMutation,
 } from "../slices/ordersApiSlice";
+import { handleProductImageError, normalizeProductImage } from "../utils/productImage";
 
 const OrderScreen = () => {
   const { id: orderId } = useParams();
@@ -105,7 +106,7 @@ const OrderScreen = () => {
               {order.orderItems.map((item) => (
                 <ListGroup.Item key={item.product}>
                   <Row>
-                    <Col md={1}><Image src={item.image} alt={item.name} fluid rounded /></Col>
+                    <Col md={1}><Image src={normalizeProductImage(item.image)} alt={item.name} onError={handleProductImageError} fluid rounded /></Col>
                     <Col><Link to={`/product/${item.product}`}>{item.name}</Link></Col>
                     <Col md={4}>{item.qty} x {formatCurrency(item.price)} = {formatCurrency(item.qty * item.price)}</Col>
                   </Row>
